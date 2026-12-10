@@ -1,0 +1,35 @@
+name: Daily Cement Inventory & Margin Sync
+
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run SQL & Python Inventory Pipeline
+        run: python monitor.py
+
+      - name: Commit updated database and live dashboard
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action Bot"
+          git add cement_ops.db outputs/
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: automated daily inventory & margin sync"
+          git push
