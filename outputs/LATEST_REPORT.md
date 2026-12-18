@@ -1,19 +1,19 @@
 # Live Cement Inventory & Margin Report
-**Last Automated Sync:** `2026-12-17 08:45 UTC`
+**Last Automated Sync:** `2026-12-18 08:40 UTC`
 
 ## Executive KPIs
-- **Total Bags Dispatched:** 4,841 bags
-- **Total Realized Net Margin:** Rs. 215,441.00
-- **SKUs Requiring Action:** 1 of 5
+- **Total Bags Dispatched:** 5,022 bags
+- **Total Realized Net Margin:** Rs. 222,258.50
+- **SKUs Requiring Action:** 2 of 5
 
 ## Current SKU Status Table
 | sku_id      | product_name               |   current_stock_bags |   reorder_level_bags |   avg_daily_sales |   days_of_inventory |   net_margin_per_bag |   margin_pct |   total_bags_sold |   realized_profit_inr | stock_status   |
 |:------------|:---------------------------|---------------------:|---------------------:|------------------:|--------------------:|---------------------:|-------------:|------------------:|----------------------:|:---------------|
-| CEM-SHR-43  | Shree Jung Rodhak (OPC 43) |                  124 |                  140 |              42.8 |                 2.9 |                 39.5 |         10.8 |               942 |               40373   | REORDER NOW    |
-| CEM-AMB-PPC | Ambuja (PPC)               |                  224 |                  150 |              45.7 |                 4.9 |                 40.5 |         10.7 |              1005 |               43968.5 | HEALTHY        |
-| CEM-WON-53  | Wonder Cement (OPC 53)     |                  207 |                  120 |              42.6 |                 4.9 |                 34.5 |          9   |               938 |               40989.5 | HEALTHY        |
-| CEM-ACC-PPC | ACC (PPC)                  |                  219 |                  180 |              40.8 |                 5.4 |                 36.5 |          9.7 |               897 |               37331.5 | HEALTHY        |
-| CEM-ULT-53  | UltraTech (OPC 53)         |                  286 |                  200 |              48.1 |                 5.9 |                 49.5 |         12.5 |              1059 |               52778.5 | HEALTHY        |
+| CEM-AMB-PPC | Ambuja (PPC)               |                  174 |                  150 |              45.9 |                 3.8 |                 38   |         10.1 |              1055 |               45868.5 | WATCHLIST      |
+| CEM-WON-53  | Wonder Cement (OPC 53)     |                  164 |                  120 |              42.7 |                 3.8 |                 32   |          8.3 |               981 |               42365.5 | WATCHLIST      |
+| CEM-ACC-PPC | ACC (PPC)                  |                  190 |                  180 |              40.3 |                 4.7 |                 34   |          9.1 |               926 |               38317.5 | HEALTHY        |
+| CEM-ULT-53  | UltraTech (OPC 53)         |                  256 |                  200 |              47.3 |                 5.4 |                 47   |         11.9 |              1089 |               54188.5 | HEALTHY        |
+| CEM-SHR-43  | Shree Jung Rodhak (OPC 43) |                  295 |                  140 |              42.2 |                 7   |                 39.5 |         10.8 |               971 |               41518.5 | HEALTHY        |
 
 ## Visual Dashboard
 ![Live Inventory Dashboard](live_inventory_dashboard.png)
